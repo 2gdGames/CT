@@ -1,0 +1,5 @@
+KEY,TEXTURE,HP,SPEED,DAMAGE,COIN,SIZE,WEIGHT,MIN_ROUND
+1,enemy_basic,20,90,1,1,64,10,1
+2,enemy_fast,12,170,1,1,50,5,3
+3,enemy_tank,60,55,3,3,88,3,6
+100,enemy_boss,600,45,5,20,160,0,0

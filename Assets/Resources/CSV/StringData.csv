@@ -1,0 +1,64 @@
+KEY,KO
+COMMON_BTN_CONFIRM,확인
+MSG_TITLE,알림
+GAME_TXT_ROUND,라운드 {0}
+GAME_TXT_BOSS_ROUND,보스 라운드 {0}
+GAME_TXT_TIME,{0}초
+GAME_TXT_AMMO,{0} / {1}
+GAME_TXT_COIN,{0}
+GAME_BTN_UPGRADE,업그레이드
+TOAST_TXT_INTEREST,이자 +{0}
+TOAST_TXT_NO_COIN,동전이 부족합니다
+TOAST_TXT_FULL,탄창이 가득 찼습니다
+TOAST_TXT_ROUND_START,라운드 {0} 시작
+TOAST_TXT_BOSS_ROUND_START,보스 라운드 {0} 시작
+MSG_TXT_DEFEAT,패배했습니다.\n라운드 {0}부터 다시 시작합니다.
+UPGRADE_TITLE,업그레이드
+UPGRADE_CATEGORY_0,생산 강화
+UPGRADE_CATEGORY_1,액션 강화
+UPGRADE_CATEGORY_2,공격 강화
+UPGRADE_CATEGORY_3,포탑 강화
+UPGRADE_CATEGORY_4,스킬 강화
+UPGRADE_TXT_LEVEL,{0}/{1}
+UPGRADE_TXT_COST,{0}
+UPGRADE_TXT_MAX,MAX
+UPGRADE_TXT_LOCK,이전 업그레이드가 필요합니다
+UPGRADE_TXT_SELECT,업그레이드를 선택하세요
+UPGRADE_BTN_BUY,구매
+UPGRADE_NAME_101,동전 생성 주기
+UPGRADE_NAME_102,처치 보너스
+UPGRADE_NAME_103,이율 증가
+UPGRADE_NAME_201,동전 줍기 강화
+UPGRADE_NAME_202,자석 줍기
+UPGRADE_NAME_203,자석 범위
+UPGRADE_NAME_204,동전 넣기 강화
+UPGRADE_NAME_205,자동 장전
+UPGRADE_NAME_301,공격력 증가
+UPGRADE_NAME_302,공격속도 증가
+UPGRADE_NAME_303,보조 공격
+UPGRADE_NAME_304,관통탄
+UPGRADE_NAME_305,사거리 증가
+UPGRADE_NAME_306,다중 타겟
+UPGRADE_NAME_401,회피율 증가
+UPGRADE_NAME_402,탄창 강화
+UPGRADE_NAME_501,러쉬
+UPGRADE_NAME_502,돈망치
+UPGRADE_DESC_101,맵에 동전이 {0}초마다 생성됩니다
+UPGRADE_DESC_102,적 처치 시 {0}% 확률로 동전을 1개 더 떨어뜨립니다
+UPGRADE_DESC_103,이자로 받는 비율이 {0}%가 됩니다
+UPGRADE_DESC_201,동전을 주울 때 주변 동전 {0}개를 같이 줍습니다
+UPGRADE_DESC_202,마우스 커서에 닿은 동전을 자동으로 줍습니다
+UPGRADE_DESC_203,자석 범위가 {0}이 됩니다
+UPGRADE_DESC_204,동전을 넣을 때 {0}발을 더 장전합니다 (동전도 그만큼 씁니다)
+UPGRADE_DESC_205,{0}초마다 동전 1개로 1발을 자동 장전합니다
+UPGRADE_DESC_301,공격력이 {0}이 됩니다
+UPGRADE_DESC_302,공격 간격이 {0}초가 됩니다
+UPGRADE_DESC_303,{0}발마다 무료 추가 공격을 1회 합니다
+UPGRADE_DESC_304,탄환이 적을 관통합니다
+UPGRADE_DESC_305,사거리가 {0}이 됩니다
+UPGRADE_DESC_306,한 번에 적 {0}명을 노립니다
+UPGRADE_DESC_401,공격당할 때 {0}% 확률로 회피합니다
+UPGRADE_DESC_402,최대 장전 수가 {0}발이 됩니다
+UPGRADE_DESC_501,{0}초 동안 공격속도가 크게 오릅니다 (단축키 1)
+UPGRADE_DESC_502,동전을 써서 포탑 주변 적에게 {0} 피해를 줍니다 (단축키 2)
+COMMON_BTN_CLOSE,닫기
